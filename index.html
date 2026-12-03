@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · Repository of Remnants</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="data-detective.css">
+</head>
+<body>
+<div class="app">
+<aside class="side" id="ddSide">
+<div class="brand"><div class="mark">RR</div><h2>Repository<br>of Remnants</h2><small>2006 – 2046</small></div>
+<nav class="nav">
+<a href="index.html" class="active" aria-current="page">Dashboard</a>
+<a href="inspector.html">Data Inspector</a>
+<a href="simulation.html">Simulation</a>
+<a href="decisions.html">Decision History</a>
+</nav>
+<p class="motto">Preserve.<br>Verify. Remember.</p>
+</aside>
+<main class="main">
+<div class="top"><button class="menu-btn" id="ddMenu" aria-label="Menu">☰</button><span class="label">National Museum of Human Achievements</span></div>
+<header class="head"><div><h1>Dashboard</h1><p class="sub">A glance at the reliability of our heritage data.</p></div><div class="museum">Musée National des Réussites de l'Humanité<br>(2006 – 2046)</div></header>
+<section class="grid g2">
+<div class="card"><div class="label">Valid exhibits</div><div class="big" id="ddTotal">–</div><p class="sub" id="ddTotalSub"></p></div>
+<div class="card"><div class="label">Data reliability</div><div class="big" id="ddReliability">–</div><div class="bar"><i id="ddBar" style="width:0"></i></div></div>
+</section>
+<section class="grid g2 mt">
+<div class="card"><h3>Museum wings</h3><div class="grid g3" id="ddWings"></div></div>
+<div class="card"><h3>Recent alerts</h3><p id="ddAlert"></p><p class="sub" id="ddAlertSub"></p><a class="btn mt" href="inspector.html">Open inspector →</a></div>
+</section>
+<section class="card mt"><div class="label">Calculation rule</div><p id="ddRule"></p></section>
+</main>
+</div>
+<script src="data-detective.js"></script>
+<script src="data-detective-ui.js"></script>
+</body>
+</html>
